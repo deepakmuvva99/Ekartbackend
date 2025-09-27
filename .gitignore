@@ -1,0 +1,16 @@
+# Python
+*.pyc
+__pycache__/
+
+# Django
+db.mysql
+/staticfiles/
+/media/
+
+# Environment
+.env
+venv/
+
+# IDEs
+.vscode/
+.idea/
