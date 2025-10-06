@@ -1,15 +1,20 @@
 # Python
-*.pyc
 __pycache__/
+*.py[cod]
+*.sqlite3
+*.log
+
+# Env
+.env
+env/
+venv/
+ENV/
 
 # Django
-db.mysql
-/staticfiles/
-/media/
-
-# Environment
-.env
-venv/
+*.pyc
+*.pyo
+staticfiles/
+media/
 
 # IDEs
 .vscode/
