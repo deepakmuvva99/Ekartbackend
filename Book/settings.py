@@ -47,6 +47,11 @@ ROOT_URLCONF = 'Book.urls'
 
 CORS_ALLOW_ALL_ORIGINS = True  # Optional: you can restrict to frontend URL
 
+CORS_ALLOWED_ORIGINS = [
+    "https://ecommerce-frontend-vryh.onrender.com/",
+]
+
+CORS_ALLOW_CREDENTIALS = True
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
